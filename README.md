@@ -10,6 +10,7 @@ Static site for GitHub Pages. No build step.
 
 ## Edit
 - Replace "Lab Name", the placeholder text, and the `your-username` / email links in each `.html` file.
+- Add or edit people in `people.js` (name, role, bio, links). Anyone with a `bio` gets their own page at `person.html?id=their-id`.
 - Add a publication by copying a `<li class="pub">` block in `publications.html`.
 - Add news by copying an `<li>` in `news.html`.
 - Colors and fonts are variables at the top of `style.css`.
